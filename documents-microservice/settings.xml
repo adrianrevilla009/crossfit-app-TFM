@@ -27,7 +27,7 @@
         <server>
             <id>github</id>
             <username>adrianrevilla009</username>
-            <password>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</password>
+            <password>${env.GITHUB_TOKEN}</password>
         </server>
     </servers>
 
